@@ -1,0 +1,30 @@
+.bid-overlay {
+    position: absolute;
+    z-index: 2147483647; /* Max z-index to stay on top */
+    pointer-events: none;
+}
+
+.bid-btn {
+    pointer-events: auto;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 4px 8px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: all 0.2s ease;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.bid-btn:hover {
+    background: #fff;
+    transform: scale(1.1);
+}
+
+.bid-btn.added {
+    background: #4CAF50;
+    color: white;
+    border-color: #388E3C;
+}

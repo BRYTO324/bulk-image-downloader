@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Bulk Image Downloader - Smart Overlay",
+  "version": "1.0.0",
+  "description": "Enterprise-level bulk image downloader with smart DOM detection.",
+  "permissions": ["storage", "downloads", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["utils/storage.js", "content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.PNG",
+    "48": "icons/icon48.PNG",
+    "128": "icons/icon128.PNG"
+  }
+}
